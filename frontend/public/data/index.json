@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-17T18:00:22+00:00",
+  "updated": "2026-12-18T17:49:42+00:00",
   "tickers": [
     {
       "symbol": "SIGMAADV",
-      "last": 1007.25,
-      "changePct": 2.69,
-      "asOf": "2026-12-17",
-      "rows": 1235
+      "last": 1010.5,
+      "changePct": 0.32,
+      "asOf": "2026-12-18",
+      "rows": 1236
     },
     {
       "symbol": "ETERNAL",
-      "last": 412.35,
-      "changePct": 1.33,
-      "asOf": "2026-12-17",
-      "rows": 1235
+      "last": 410.25,
+      "changePct": -0.51,
+      "asOf": "2026-12-18",
+      "rows": 1236
     },
     {
       "symbol": "MANIPALHOS",
-      "last": 781.65,
-      "changePct": 0.11,
-      "asOf": "2026-12-17",
-      "rows": 92
+      "last": 788.05,
+      "changePct": 0.82,
+      "asOf": "2026-12-18",
+      "rows": 93
     },
     {
       "symbol": "SBIN",
-      "last": 1082.8,
-      "changePct": 0.82,
-      "asOf": "2026-12-17",
-      "rows": 1235
+      "last": 1112.0,
+      "changePct": 2.7,
+      "asOf": "2026-12-18",
+      "rows": 1236
     }
   ]
 }
