@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-18T17:49:42+00:00",
+  "updated": "2026-12-21T21:15:20+00:00",
   "tickers": [
     {
       "symbol": "SIGMAADV",
       "last": 1010.5,
       "changePct": 0.32,
       "asOf": "2026-12-18",
-      "rows": 1236
+      "rows": 1234
     },
     {
       "symbol": "ETERNAL",
       "last": 410.25,
       "changePct": -0.51,
       "asOf": "2026-12-18",
-      "rows": 1236
+      "rows": 1234
     },
     {
       "symbol": "MANIPALHOS",
@@ -27,7 +27,7 @@
       "last": 1112.0,
       "changePct": 2.7,
       "asOf": "2026-12-18",
-      "rows": 1236
+      "rows": 1234
     }
   ]
 }
